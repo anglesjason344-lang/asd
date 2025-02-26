@@ -17,8 +17,14 @@
 """Simplifies imports from inner modules."""
 
 from filonov.creative_map import CreativeMap
+from filonov.filonov_service import CreativeMapGenerateRequest, FilonovService
 from filonov.inputs.input_service import MediaInputService
 
-__all__ = ['MediaInputService', 'CreativeMap']
+__all__ = [
+  'FilonovService',
+  'CreativeMapGenerateRequest',
+  'MediaInputService',
+  'CreativeMap',
+]
 
 __version__ = '0.0.3'
