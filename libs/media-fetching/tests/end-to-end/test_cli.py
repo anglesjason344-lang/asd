@@ -43,7 +43,7 @@ class TestMediaFetcher:
         f'--media-type {media_type} '
         f'--googleads.account={filonov_account} '
         '--googleads.campaign_types=pmax '
-        '--extra-info googleads.main_geo '
+        '--extra-info=googleads.main_geo '
         '--writer console '
       )
       result = subprocess.run(command, shell=True, check=False)
